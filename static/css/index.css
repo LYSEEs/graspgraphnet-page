@@ -189,12 +189,9 @@ body {
 }
 
 .publication-venue {
-    color: var(--text-secondary);
+    color: var(--text-primary);
     width: fit-content;
-    font-weight: 600;
-    background: var(--background-accent);
-    padding: 0.5rem 1rem;
-    border-radius: var(--border-radius);
+    font-weight: 700;
     margin-top: 1rem;
     display: inline-block;
 }
